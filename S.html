@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hamari Yaadein</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+    body{
+        margin:0;
+        background:black;
+        font-family:'Poppins',sans-serif;
+        overflow:hidden;
+    }
+
+    .title{
+        text-align:center;
+        color:white;
+        font-size:50px;
+        margin-top:20px;
+        animation:fadeIn 2s ease forwards;
+    }
+
+    .slideshow{
+        width:80%;
+        height:60vh;
+        margin:40px auto;
+        border-radius:20px;
+        overflow:hidden;
+        box-shadow:0 0 30px #ff77e9;
+        animation:fadeIn 3s ease forwards;
+    }
+
+    .slideshow img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        animation:slide 20s infinite;
+    }
+
+    @keyframes slide{
+        0%{opacity:1;}
+        25%{opacity:0;}
+        50%{opacity:1;}
+        75%{opacity:0;}
+        100%{opacity:1;}
+    }
+
+    .btn{
+        display:block;
+        margin:20px auto;
+        padding:15px 40px;
+        width:250px;
+        background:#ff4ad8;
+        color:white;
+        text-decoration:none;
+        border-radius:40px;
+        text-align:center;
+        font-size:20px;
+        transition:0.3s;
+    }
+    .btn:hover{
+        transform:scale(1.1);
+        box-shadow:0 0 20px #ff4ad8;
+    }
+
+    p{
+        text-align:center;
+        color:white;
+        font-size:22px;
+        margin:10px 0;
+        animation:fadeIn 3s ease forwards;
+    }
+
+    @keyframes fadeIn{
+        from{opacity:0;transform:translateY(20px);}
+        to{opacity:1;transform:translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+<h1 class="title">Hamari Khoobsurat Yaadein 💕</h1>
+
+<p>Tari awaz sunana ka liya ham trasty ha</p>
+<p>Tari Khubsorti ka koi jwab nahi</p>
+<p>Ak Tum Or ak ma or koi na ho in duniya ma</p>
+<p>Jab bhi tum hasti ho, mere din roshan ho jate hain</p>
+<p>Tere bina yeh zindagi adhoori si lagti hai</p>
+<p>Teri har muskan mere dil ko chhoo jati hai</p>
+<p>Hamari yaadein sada ke liye mere dil mein basi rahengi</p>
+<p>Or Hum Hmasha Ka Liya Ak Hoo Gay Gy</p>
+
+<a class="btn" href="H.html">Next Page</a>
+
+</body>
+</html>
